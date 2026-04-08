@@ -16,11 +16,6 @@
       "static/chunks/main-app.js",
       "static/chunks/app/project-a/page.js"
     ],
-    "/project-b/page": [
-      "static/chunks/webpack.js",
-      "static/chunks/main-app.js",
-      "static/chunks/app/project-b/page.js"
-    ],
     "/project-a/features/page": [
       "static/chunks/webpack.js",
       "static/chunks/main-app.js",
